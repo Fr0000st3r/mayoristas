@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-TVLCZZK2');</script>
+    <!-- End Google Tag Manager -->
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/img/logo-regio-removebg-preview.png">
+    <title>Regio - Mayoristas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@200..800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio,line-clamp,container-queries"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script defer="" src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/validator@latest/validator.min.js"></script>
+    <script src="https://unpkg.com/micromodal/dist/micromodal.min.js"></script>
+
+
+    <link rel="stylesheet" href="css/styles-mayoristas.css">
+     <!-- Meta Pixel Code -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1059578631753567');
+        fbq('track', 'PageView');
+        </script>
+        <noscript><img height="1" width="1" style="display:none"
+        src=https://www.facebook.com/tr?id=1059578631753567&ev=PageView&noscript=1
+        /></noscript>
+        <!-- End Meta Pixel Code -->
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TVLCZZK2"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+    <style>
+        @font-face {
+            font-family: 'Congenial';
+            src: url('/fonts/Congenial-Black.otf') format('opentype');
+            font-weight: 900;
+        }
+
+        @font-face {
+            font-family: 'Congenial';
+            src: url('/fonts/Congenial-Bold.otf') format('opentype');
+            font-weight: 700;
+        }
+
+        @font-face {
+            font-family: 'Congenial';
+            src: url('/fonts/Congenial-ExtraLight.otf') format('opentype');
+            font-weight: 200;
+        }
+
+        @font-face {
+            font-family: 'Congenial';
+            src: url('/fonts/Congenial-Hairline.otf') format('opentype');
+            font-weight: 100;
+        }
+
+        @font-face {
+            font-family: 'Congenial';
+            src: url('/fonts/Congenial-Heavy.otf') format('opentype');
+            font-weight: 800;
+        }
+
+        @font-face {
+            font-family: 'Congenial';
+            src: url('/fonts/Congenial-Light.otf') format('opentype');
+            font-weight: 300;
+        }
+
+        @font-face {
+            font-family: 'Congenial';
+            src: url('/font/Congenial\ Medium.ttf') format('opentype');
+            font-weight: 500;
+        }
+
+        @font-face {
+            font-family: 'Congenial';
+            src: url('/fonts/Congenial\ Regular.ttf') format('opentype');
+            font-weight: 400;
+        }
+
+        @font-face {
+            font-family: 'Congenial';
+            src: url('/fonts/Congenial-Thin.otf') format('opentype');
+            font-weight: 100;
+        }
+
+        @font-face {
+            font-family: 'Congenial';
+            src: url('/fonts/Congenial-UltraLight.otf') format('opentype');
+            font-weight: 100;
+        }
+
+        body {
+            font-family: Assistant;
+        }
+
+        .congenial {
+            font-family: 'Congenial';
+        }
+
+        @media (min-width:1200px) {
+            .slider-grades-descuentos {
+                grid-template-columns: 445px 1fr;
+            }
+        }
+
+
+        .modal {
+            display: none;
+        }
+
+        .modal.is-open {
+            display: block;
+        }
+
+        .modal__overlay {
+            background-color: rgba(0, 0, 0, 0.6);
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .modal__container {
+            background-color: white;
+            padding: 20px;
+            max-width: 792px;
+            max-height: 568px;
+            height: 100%;
+            width: 100%;
+            position: relative;
+        }
+
+        .modal__content {
+            margin-bottom: 20px;
+        }
+
+        .modal__footer {
+            text-align: right;
+        }
+
+        .modal__btn {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        .modal__close {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+        }
+    </style>
+    <!-- CINTILLO -->
+    <div
+        class="w-full h-[24px] lg:h-[40px] flex-shrink-0 bg-[var(--Regio-Tertiary-Hot-pink-600,#D33086)] flex items-center">
+        <p class="text-white mx-auto text-[10px] lg:text-[14px] font-medium leading-[13.5px] lg:leading-[18.9px] tracking-[0.28px]"
+            style="font-family: Assistant;">
+            Di lo que sientes con los stickers Regio; regístrate para descargarlos.</p>
+    </div>
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-navbar pl-[23px] md:pl-0">
+        <div class="lg:max-w-[1200px] mx-auto flex justify-between items-center h-[48px] lg:h-[80px]">
+
+            <div class="flex items-center">
+                <a href="https://promos.papelregio.com/"><img
+                        src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/marca-regio-papel-higienico.png"
+                        alt="Logo" class="w-[41px] lg:w-[67px] h-auto"></a>
+            </div>
+
+            <div class="hidden md:flex items-center space-x-16">
+
+                <a href="https://promos.papelregio.com/" class="text-[14px] assistant">
+                    Inicio</a>
+                <a href="https://promos.papelregio.com/#productoIdeal" class="text-[14px] assistant">Papel
+                    Higiénico</a>
+                <a href="https://promos.papelregio.com/#productoIdeal" class="text-[14px] assistant">Toallas
+                    de Cocina</a>
+                <a href="https://promos.papelregio.com/" class="text-[14px] assistant">Regio
+                    Stickers</a>
+                <a href="https://promos.papelregio.com/#tooltips" class="text-[14px] assistant">
+                    Lanzamientos</a>
+
+                <!-- <div class="flex items-center" style="margin-left: 82px;">
+                    <a href="#"><img src="h ttps://landing-assets.ignicdn.com/regio_stickers_mayoristas/search.png" class="icono-lupa-desktop" alt=""></a>
+                </div> -->
+            </div>
+
+            <div class="md:hidden flex items-center">
+                <!-- <div class="flex items-center mr-4 mb-[3px]">
+                    <img src="h ttps://landing-assets.ignicdn.com/regio_stickers_mayoristas/search.png" class="icono-lupa-mobile" alt="">
+                </div> -->
+
+                <div x-data="{ open: false }">
+                    <button @click="open = !open" class="text-white focus:outline-none mr-[22px]" style="height: 25px;">
+                        <svg class="text-[#242424] w-[17px] h-[22px]" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="1.5" d="M1 1h15M1 7h15"></path>
+                            <text x="8.5" y="18" fill="currentColor" text-anchor="middle" font-size="8px"
+                                font-style="normal" font-weight="400" line-height="10.8px">Menú</text>
+                        </svg>
+                    </button>
+
+                    <div x-show="open" @click.away="open = false" class="fixed inset-0 bg-white z-50">
+                        <div class="h-[48px] border-menu-hamburguesa">
+                            <div class="flex items-center">
+                                <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/marca-regio-papel-higienico.png"
+                                    alt="Logo" class="w-[41px] lg:w-[67px] ml-[23px] mt-[9px]">
+                            </div>
+                            <button @click="open = false" class="absolute top-[16px] right-[22.03px] text-black">
+                                <svg width="17" height="17" viewBox="0 0 17 17" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4.2428 4.24268L12.7281 12.728" stroke="#5C5C5C" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                    <path d="M12.7279 4.24267L4.24262 12.728" stroke="#5C5C5C" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="mt-[47px] ml-[24px]">
+                            <a href="https://promos.papelregio.com/" class="block text-item-active-menu-hamburguesa mb-8">Inicio</a>
+                            <a href="https://promos.papelregio.com/#productoIdeal" class="block text-item-menu-hamburguesa mb-8">Papel Higiénico</a>
+                            <a href="https://promos.papelregio.com/#productoIdeal" class="block text-item-menu-hamburguesa mb-8">Toallas de Cocina</a>
+                            <a href="https://promos.papelregio.com/" class="block text-item-menu-hamburguesa mb-8">Regio Stickers</a>
+                            <a href="https://promos.papelregio.com/#tooltips" class="block text-item-menu-hamburguesa mb-8">Lanzamientos</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- f     -->
+    <div class="bg-[url('../img/Landing-MobileOC_mayoristas.jpg')] lg:bg-[url('../img/Landing-DeskOC_mayoristas.jpg')] bg-[#011f67] bg-contain lg:bg-no-repeat lg:bg-contain lg:bg-center lg:bg-top"
+        x-data="{ activeClass: 'bg-hero-1-desktop' }" :class="activeClass">
+        <div class="grid grid-cols-4 lg:grid-cols-12 lg:max-w-[1200px] mx-auto gap-x-4 lg:gap-x-6 ">
+            <div class="col-span-full lg:col-span-6 bg-hero-1 flex items-center justify-center h-[310px] md:h-[240px]">
+                <img class="mx-auto lg:hidden z-[-1]" alt="">
+                <!-- <img src="h ttps://landing-assets.ignicdn.com/regio_stickers_mayoristas/img_hero1_desktop.png" class="mx-auto hidden lg:block" style="width: 523px;"
+                    alt=""> -->
+            </div>
+            <div class="col-span-full lg:col-span-6 bg-[#0c2a68] md:bg-transparent">
+                <div
+                    class="bg-white lg:rounded-b-lg rounded-t-lg lg:px-[27px] py-[24px] lg:my-[70px] form-size-desktop mx-auto lg:max-w-[432px] lg:min-h-[536px]">
+                    <div id="formContain">
+                        <p
+                            class="text-[18px] lg:text-[24px] text-[#FF6500] congenial text-center px-6 w-[330px] mx-auto leading-[22.5px] lg:leading-[30px]">
+                            ¡Mantén tu tienda siempre al día con Regio!</p>
+                        <p
+                            class="text-[var(--Transversal-Neutrals-Midnight,#242424)] text-center assistant text-[14px] lg:text-[16px] font-normal leading-[17.5px] lg:leading-[24.8px] tracking-[0.32px] w-[273px] lg:w-[382px] mx-auto">
+                            Suscríbete y recibe <span class="font-medium">novedades, promociones exclusivas y
+                                tips</span> para mejorar tus ventas.</p>
+                        <div class="px-6  pb-5 lg:pb-0">
+                            <form class="mt-3 lg:mt-[14px]">
+                                <div class="flex">
+                                    <div class="w-1/2 pr-1 md:pr-2">
+                                        <label for="nombre"
+                                            class="text-[12px] leading-[16.2px] lg:text-[14px] lg:leading-[18.9px]">Nombre
+                                            (s)</label>
+                                        <input type="text"
+                                            class="mt-[4px] rounded border-form1 w-full h-[34px] md:h-12"
+                                            id="first_name">
+                                        <small id="first_name_error" class="text-red-600 hidden"></small>
+                                    </div>
+                                    <div class="w-1/2 pl-1 md:pl-2">
+                                        <label for="apellidos"
+                                            class="text-[12px] leading-[16.2px] lg:text-[14px] lg:leading-[18.9px]">Apellidos
+                                        </label>
+                                        <input type="text"
+                                            class="mt-[4px] rounded border-form1 w-full h-[34px] md:h-12"
+                                            id="last_name">
+                                        <small id="last_name_error" class="text-red-600 hidden"></small>
+                                    </div>
+                                </div>
+                                <div class="mt-[15px]">
+                                    <label for="email"
+                                        class="text-[12px] leading-[16.2px] lg:text-[14px] lg:leading-[18.9px]">Correo
+                                        electrónico</label>
+                                    <input type="email"
+                                        class="mt-[4px] rounded border-form1 w-full h-[34px] md:h-12" id="email">
+                                    <small id="email_error" class="text-red-600 hidden"></small>
+                                </div>
+                                <div class="mt-[15px]">
+                                    <label for="celular"
+                                        class="text-[12px] leading-[16.2px] lg:text-[14px] lg:leading-[18.9px]">Celular</label>
+                                    <input type="tel"
+                                        class="mt-[4px] phone-placeholder rounded border-form1 w-full h-[34px] md:h-12"
+                                        id="phone" placeholder="10 dígitos">
+                                    <small id="phone_error" class="text-red-600 hidden"></small>
+                                </div>
+                                <div class="mt-[15px] flex items-start disclaimer-form1">
+                                    <input type="checkbox" class="mr-2 block align-top rounded" id="disclaimer">
+                                    <label
+                                        class="text-[var(--Transversal-Neutrals-Dark-gray,#5C5C5C)] assistant text-[12px] font-normal leading-[135%]"
+                                        for="disclaimer">
+                                        Acepto <a href="https://www.papelregio.com/politica-de-privacidad/" class="text-[#142B85] underline">términos y
+                                            condiciones.</a> Deseo recibir ofertas y promociones de
+                                        Regio.
+                                    </label>
+                                    <small id="disclaimer_error" class="text-red-600 hidden"></small>
+                                </div>
+                                <button type="submit"
+                                    class="flex w-full h-[48px] px-[24px] justify-center items-center flex-shrink-0 rounded-[100px] text-white bg-[var(--regio-primary-deep-blue-900-p,#001A70)] hover:bg-[#0C2B93] mt-[26px] lg:text-[20px] submit1"
+                                    id="submit1">Regístrate</button>
+                            </form>
+                        </div>
+                    </div>
+                    <!-- /*SUCCESS*/ -->
+                    <div id="successView" class="hidden px-6">
+                        <div class="md:max-w-[392px] mt-[116px]">
+                            <p class="text-[#FF6500] text-center congenial text-[24px] font-normal leading-[30px]">¡Te
+                                has registrado al <br> newsletter!</p>
+                        </div>
+                        <div class="md:max-w-[382px] mt-1 text-center">
+                            <p>A partir de ahora, recibirás <span class="bold">novedades, promociones exclusivas y
+                                    tips</span> para mejorar <br> tus ventas a tu correo electrónico.</p>
+                        </div>
+                        <div class="mt-[111px] md:mt-[24px]">
+                            <p class="text-center text-[#142B85] underline"><a href="https://www.papelregio.com/">Ir a
+                                    comprar</a></p>
+                        </div>
+                    </div>
+
+                    <!-- VALIDACION Y SUCCESS DE FORM1 -->
+
+                    <script>
+                        document.addEventListener("DOMContentLoaded", function() {
+                            var botonRegistro = document.querySelector(".submit1");
+                    
+                            botonRegistro.addEventListener("click", function(event) {
+                                event.preventDefault();
+                    
+                                var firstName = document.getElementById("first_name").value;
+                                var lastName = document.getElementById("last_name").value;
+                                var email = document.getElementById("email").value;
+                                var phone = document.getElementById("phone").value;
+                                var terms = document.getElementById("disclaimer").checked;
+                                var succesContain = document.getElementById("successView");
+                                var formContain = document.getElementById("formContain");
+                    
+                                var firstNameError = document.getElementById("first_name_error");
+                                var lastNameError = document.getElementById("last_name_error");
+                                var emailError = document.getElementById("email_error");
+                                var phoneError = document.getElementById("phone_error");
+                                var termsError = document.getElementById("disclaimer_error");
+                    
+                                // Validaciones
+                                if (!firstName.trim()) {
+                                    firstNameError.textContent = "El campo nombre(s) es obligatorio";
+                                    firstNameError.classList.remove("hidden");
+                                    return;
+                                } else {
+                                    firstNameError.classList.add("hidden");
+                                }
+                    
+                                if (!lastName.trim()) {
+                                    lastNameError.textContent = "El campo apellidos es obligatorio";
+                                    lastNameError.classList.remove("hidden");
+                                    return;
+                                } else {
+                                    lastNameError.classList.add("hidden");
+                                }
+                    
+                                if (!email.trim()) {
+                                    emailError.textContent = "El campo email es obligatorio";
+                                    emailError.classList.remove("hidden");
+                                    return;
+                                } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { // Reemplazo de validator
+                                    emailError.textContent = "Ingresa una dirección de email válida";
+                                    emailError.classList.remove("hidden");
+                                    return;
+                                } else {
+                                    emailError.classList.add("hidden");
+                                }
+                    
+                                if (!phone.trim()) {
+                                    phoneError.textContent = "El campo número de teléfono es obligatorio";
+                                    phoneError.classList.remove("hidden");
+                                    return;
+                                } else if (!/^\d{10}$/.test(phone)) {
+                                    phoneError.textContent = "El campo número de teléfono debe tener 10 dígitos";
+                                    phoneError.classList.remove("hidden");
+                                    return;
+                                } else {
+                                    phoneError.classList.add("hidden");
+                                }
+                    
+                                if (!terms) {
+                                    termsError.textContent = "Debes aceptar los términos y condiciones";
+                                    termsError.classList.remove("hidden");
+                                    return;
+                                } else {
+                                    termsError.classList.add("hidden");
+                                }
+                    
+                                // Enviar datos si todas las validaciones pasan
+                                if (firstName && lastName && email && phone && terms) {
+                                    succesContain.classList.remove("hidden");
+                                    formContain.classList.add("hidden");
+                    
+                                    const raw = JSON.stringify({
+                                        "first_name": firstName,
+                                        "last_name": lastName,
+                                        "personal_email": email,
+                                        "phone_number": phone
+                                    });
+                    
+                                    const requestOptions = {
+                                        method: "POST",
+                                        headers: {
+                                            "Content-Type": "application/json",
+                                        },
+                                        body: raw
+                                    };
+                    
+                                    fetch("https://api-es.ign i.com/api/v1/landing_regio/mayoreo/register", requestOptions)
+                                        .then((response) => {
+                                            if (!response.ok) {
+                                                throw new Error("Network response was not ok " + response.statusText);
+                                            }
+                                            return response.json();
+                                        })
+                                        .then((result) => {
+                                            // document.getElementById("successForm").classList.remove("hidden");
+                                            // document.getElementById("form").classList.add("hidden");
+                                            // document.getElementById("formTitle").classList.add("hidden");
+                                        })
+                                        .catch((error) => {
+                                            console.error(error);
+                                            alert("Ocurrió un error al enviar el formulario. Inténtalo nuevamente.");
+                                        });
+                                }
+                            });
+                        });
+                    </script>
+                    
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- PORTAFOLIO -->
+    <div class="lg:max-w-[1200px] pt-[20px] lg:pt-[120px] mx-auto">
+        <p
+            class="text-[var(--Transversal-Neutrals-Midnight,#242424)] congenial text-center text-[18px] lg:text-[40px] font-normal leading-[50px]">
+            Conoce el portafolio de Rinde+​</p>
+        <div class="grid grid-cols-2 lg:grid-cols-4 lg:gap-6 mt-10 ">
+            <div class="mx-auto">
+                <div class="w-[128px] lg:w-[282px] h-[128px] lg:h-[282px] bg-[#F8F8FD] flex items-center">
+                    <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/300s_gray.jpg"
+                        class="lg:w-[240px] mx-auto" alt="">
+                </div>
+                <p
+                    class="text-[var(--Regio-Secondary-Azure-700,#2D82BE)] assistant text-[12px] lg:text-[16px] font-medium leading-[24.8px] tracking-[0.32px] mt-[15.7px] lg:mt-[39px] w-[128px] lg:w-[282px]">
+                    Mayoreo</p>
+                <p
+                    class="text-[var(--Transversal-Neutrals-Ash,#373737)] assistant text-[14px] lg:text-[24px] font-light leading-[21.7px] lg:leading-[30px] w-[128px] lg:w-[282px]">
+                    Regio Rinde+ 10x4s 300 hojas​</p>
+                <button href="#" data-product-id="1"
+                    class="flex w-[104px] underline text-sm lg:text-xl lg:w-[139px] h-[32px] lg:h-[48px] justify-center items-center rounded-[100px] text-white bg-[var(--regio-primary-deep-blue-900-p,#001A70)] hover:bg-[#0C2B93] mt-[10px] lg:mt-6 ver-detalle">Ver
+                    detalle</button>
+            </div>
+
+            <div class="mx-auto">
+                <div class="w-[128px] lg:w-[282px] h-[128px] lg:h-[282px] bg-[#F8F8FD] flex items-center">
+                    <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/400s_gray.jpg"
+                        class="lg:w-[240px] mx-auto" alt="">
+                </div>
+                <p
+                    class="text-[var(--Regio-Secondary-Azure-700,#2D82BE)] assistant text-[12px] lg:text-[16px] font-medium leading-[24.8px] tracking-[0.32px] mt-[15.7px] lg:mt-[39px] w-[128px] lg:w-[282px]">
+                    Mayoreo</p>
+                <p
+                    class="text-[var(--Transversal-Neutrals-Ash,#373737)] assistant text-[14px] lg:text-[24px] font-light leading-[21.7px] lg:leading-[30px] w-[128px] lg:w-[282px]">
+                    Regio Rinde+ 10x4s 400 hojas​​</p>
+                    <button href="#" data-product-id="2"
+                    class="flex w-[104px] underline text-sm lg:text-xl lg:w-[139px] h-[32px] lg:h-[48px] justify-center items-center rounded-[100px] text-white bg-[var(--regio-primary-deep-blue-900-p,#001A70)] hover:bg-[#0C2B93] mt-[10px] lg:mt-6 ver-detalle">Ver
+                    detalle</button>
+            </div>
+
+            <div class="mx-auto mt-12 lg:mt-0">
+                <div class="w-[128px] lg:w-[282px] h-[128px] lg:h-[282px] bg-[#F8F8FD] flex items-center">
+                    <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/500s_gray.jpg"
+                        class="lg:w-[240px] mx-auto" alt="">
+                </div>
+                <p
+                    class="text-[var(--Regio-Secondary-Azure-700,#2D82BE)] assistant text-[12px] lg:text-[16px] font-medium leading-[24.8px] tracking-[0.32px] mt-[15.7px] lg:mt-[39px] w-[128px] lg:w-[282px]">
+                    Mayoreo</p>
+                <p
+                    class="text-[var(--Transversal-Neutrals-Ash,#373737)] assistant text-[14px] lg:text-[24px] font-light leading-[21.7px] lg:leading-[30px] w-[128px] lg:w-[282px]">
+                    Regio Rinde+ 8x6s 500 <br> hojas​​</p>
+                    <button href="#" data-product-id="3"
+                    class="flex w-[104px] underline text-sm lg:text-xl lg:w-[139px] h-[32px] lg:h-[48px] justify-center items-center rounded-[100px] text-white bg-[var(--regio-primary-deep-blue-900-p,#001A70)] hover:bg-[#0C2B93] mt-[10px] lg:mt-6 ver-detalle">Ver
+                    detalle</button>
+            </div>
+
+            <div class="mx-auto mt-12 lg:mt-0">
+                <div class="w-[128px] lg:w-[282px] h-[128px] lg:h-[282px] bg-[#F8F8FD] flex items-center">
+                    <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/600s_gray.jpg"
+                        class="lg:w-[240px] mx-auto" alt="">
+                </div>
+                <p
+                    class="text-[var(--Regio-Secondary-Azure-700,#2D82BE)] assistant text-[12px] lg:text-[16px] font-medium leading-[24.8px] tracking-[0.32px] mt-[15.7px] lg:mt-[39px] w-[128px] lg:w-[282px]">
+                    Mayoreo</p>
+                <p
+                    class="text-[var(--Transversal-Neutrals-Ash,#373737)] assistant text-[14px] lg:text-[24px] font-light leading-[21.7px] lg:leading-[30px] w-[128px] lg:w-[282px]">
+                    Regio Rinde+ 10x4s 600 hojas​​</p>
+                    <button href="#" data-product-id="4"
+                    class="flex w-[104px] underline text-sm lg:text-xl lg:w-[139px] h-[32px] lg:h-[48px] justify-center items-center rounded-[100px] text-white bg-[var(--regio-primary-deep-blue-900-p,#001A70)] hover:bg-[#0C2B93] mt-[10px] lg:mt-6 ver-detalle">Ver
+                    detalle</button>
+            </div>
+        </div>
+    </div>
+    <!-- PORTAFOLIO-2 -->
+    <div class="lg:max-w-[1200px] pt-[120px] pb-[78px] mx-auto overflow-auto">
+        <div class="flex items-center px-6 lg:px-0 flex-col lg:flex-row">
+            <p
+                class="text-[var(--Transversal-Neutrals-Midnight,#242424)] text-[18px] lg:text-[40px] congenial font-normal leading-[22.px] lg:leading-[50px] lg:w-[384px]">
+                Conoce el resto del portafolio mayorista​</p>
+            <div class="mr-auto lg:mr-0 lg:ml-auto flex mt-4 lg:mt-0">
+                <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-flecha-izquierda-circular.png"
+                    class="swiper-button-next1 w-40px] h-[40px]" alt="">
+                <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-flecha-derecha-circular.png"
+                    class="swiper-button-prev1 w-40px] h-[40px] ml-4" alt="">
+            </div>
+        </div>
+
+        <div class="grid grid-cols-4 mt-10 flex swiper slider-portafolio pl-[24px!important] lg:pl-[0px!important]">
+            <div class="swiper-wrapper">
+                <div class="mx-auto swiper-slide">
+                    <div class="w-[162px] lg:w-[282px] h-[162px] lg:h-[282px] bg-[#F8F8FD] flex items-center ">
+                        <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/papel-regio-ecomax-4-xl-rollos.jpg" class="w-[240px] mx-auto" alt="">
+                    </div>
+                    <p
+                        class="text-[var(--Regio-Secondary-Azure-700,#2D82BE)] assistant text-[12px] lg:text-[16px]  font-medium leading-[16.2px] lg:leading-[24.8px] tracking-[0.32px] mt-[39px] w-[282px]">
+                        Mayoreo</p>
+                    <p
+                        class="text-[var(--Transversal-Neutrals-Ash,#373737)] assistant tetx-[14px] lg:text-[24px] font-light leading-[21.7px] lg:leading-[30px] w-[162px] lg:w-[282px]">
+                        Regio EcoMAX 10x4s 250 hojas​​</p>
+                        <button href="#" data-product-id="5"
+                        class="flex w-[104px] text-sm lg:text-xl lg:w-[139px] h-[32px] lg:h-[48px] justify-center items-center rounded-[100px] text-white bg-[var(--regio-primary-deep-blue-900-p,#001A70)] hover:bg-[#0C2B93] mt-[10px] lg:mt-6 ver-detalle">Ver
+                        detalle</button>
+                </div>
+
+                <div class="mx-auto swiper-slide">
+                    <div class="w-[162px] lg:w-[282px] h-[162px] lg:h-[282px] bg-[#F8F8FD] flex items-center ">
+                        <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/papel-regio-aires-de-lavanda-4-rollos-200.jpg" class="w-[240px] mx-auto"
+                            alt="">
+                    </div>
+                    <p
+                        class="text-[var(--Regio-Secondary-Azure-700,#2D82BE)] assistant text-[12px] lg:text-[16px]  font-medium leading-[16.2px] lg:leading-[24.8px] tracking-[0.32px] mt-[39px] w-[282px]">
+                        Mayoreo</p>
+                    <p
+                        class="text-[var(--Transversal-Neutrals-Ash,#373737)] assistant tetx-[14px] lg:text-[24px] font-light leading-[21.7px] lg:leading-[30px] w-[162px] lg:w-[282px]">
+                        Regio Aires de Lavanda 14x4s 200 hojas​​​</p>
+                        <button href="#" data-product-id="6"
+                        class="flex w-[104px] text-sm lg:text-xl lg:w-[139px] h-[32px] lg:h-[48px] justify-center items-center rounded-[100px] text-white bg-[var(--regio-primary-deep-blue-900-p,#001A70)] hover:bg-[#0C2B93] mt-[10px] lg:mt-6 ver-detalle">Ver
+                        detalle</button>
+                </div>
+
+                <div class="mx-auto swiper-slide">
+                    <div class="w-[162px] lg:w-[282px] h-[162px] lg:h-[282px] bg-[#F8F8FD] flex items-center ">
+                        <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/papel-regio-aires-de-lavanda-4-rollos-300.jpg" class="w-[240px] mx-auto"
+                            alt="">
+                    </div>
+                    <p
+                        class="text-[var(--Regio-Secondary-Azure-700,#2D82BE)] assistant text-[12px] lg:text-[16px]  font-medium leading-[16.2px] lg:leading-[24.8px] tracking-[0.32px] mt-[39px] w-[282px]">
+                        Mayoreo</p>
+                    <p
+                        class="text-[var(--Transversal-Neutrals-Ash,#373737)] assistant tetx-[14px] lg:text-[24px] font-light leading-[21.7px] lg:leading-[30px] w-[162px] lg:w-[282px]">
+                        Regio Aires de Lavanda 12x4s 300 hojas​​​</p>
+                        <button href="#" data-product-id="7"
+                        class="flex w-[104px] text-sm lg:text-xl lg:w-[139px] h-[32px] lg:h-[48px] justify-center items-center rounded-[100px] text-white bg-[var(--regio-primary-deep-blue-900-p,#001A70)] hover:bg-[#0C2B93] mt-[10px] lg:mt-6 ver-detalle">Ver
+                        detalle</button>
+                </div>
+
+                <div class="mx-auto swiper-slide">
+                    <div class="w-[162px] lg:w-[282px] h-[162px] lg:h-[282px] bg-[#F8F8FD] flex items-center ">
+                        <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/papel-regio-aires-de-lavanda-4-rollos-500.jpg" class="w-[240px] mx-auto"
+                            alt="">
+                    </div>
+                    <p
+                        class="text-[var(--Regio-Secondary-Azure-700,#2D82BE)] assistant text-[12px] lg:text-[16px]  font-medium leading-[16.2px] lg:leading-[24.8px] tracking-[0.32px] mt-[39px] w-[282px]">
+                        Mayoreo</p>
+                    <p
+                        class="text-[var(--Transversal-Neutrals-Ash,#373737)] assistant tetx-[14px] lg:text-[24px] font-light leading-[21.7px] lg:leading-[30px] w-[162px] lg:w-[282px]">
+                        Regio Aires de Lavanda 6x4s 500 hojas​​​</p>
+                        <button href="#" data-product-id="8"
+                        class="flex w-[104px] text-sm lg:text-xl lg:w-[139px] h-[32px] lg:h-[48px] justify-center items-center rounded-[100px] text-white bg-[var(--regio-primary-deep-blue-900-p,#001A70)] hover:bg-[#0C2B93] mt-[10px] lg:mt-6 ver-detalle">Ver
+                        detalle</button>
+                </div>
+
+                <div class="mx-auto swiper-slide">
+                    <div class="w-[162px] lg:w-[282px] h-[162px] lg:h-[282px] bg-[#F8F8FD] flex items-center ">
+                        <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/papel-regio-aires-de-lavanda-32-rollos.jpg" class="w-[240px] mx-auto"
+                            alt="">
+                    </div>
+                    <p
+                        class="text-[var(--Regio-Secondary-Azure-700,#2D82BE)] assistant text-[12px] lg:text-[16px]  font-medium leading-[16.2px] lg:leading-[24.8px] tracking-[0.32px] mt-[39px] w-[282px]">
+                        Mayoreo</p>
+                    <p
+                        class="text-[var(--Transversal-Neutrals-Ash,#373737)] assistant tetx-[14px] lg:text-[24px] font-light leading-[21.7px] lg:leading-[30px] w-[162px] lg:w-[282px]">
+                        Regio Aires Lavanda 3x32s 200 hojas</p>
+                        <button href="#" data-product-id="9"
+                        class="flex w-[104px] text-sm lg:text-xl lg:w-[139px] h-[32px] lg:h-[48px] justify-center items-center rounded-[100px] text-white bg-[var(--regio-primary-deep-blue-900-p,#001A70)] hover:bg-[#0C2B93] mt-[10px] lg:mt-6 ver-detalle">Ver
+                        detalle</button>
+                </div>
+            </div>
+        </div>
+        <script>
+            const swiper = new Swiper('.slider-portafolio', {
+                direction: 'horizontal',
+                loop: true,
+                slidesPerView: 2,
+
+                pagination: {
+                    el: '.swiper-pagination',
+                },
+
+                navigation: {
+                    nextEl: '.swiper-button-next1',
+                    prevEl: '.swiper-button-prev1',
+                },
+
+                scrollbar: {
+                    el: '.swiper-scrollbar',
+                },
+                breakpoints: {
+                    768: {
+                        slidesPerView: 4,
+                        spaceBetween: 24,
+                    },
+                },
+            });
+        </script>
+    </div>
+    <!-- FORM 2 -->
+    <div
+        class="bg-[#243168] lg:bg-[url('../img/bg_form_2.jpg')] bg-cover lg:bg-cover lg:bg-center max-h-[600px] h-[600px] flex items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-2 max-w-[1200px] w-[1200px] mx-auto flex items-center">
+            <div class="hidden lg:block"></div>
+            <div class="w-full lg:w-[382px] mx-auto px-6 lg:px-0" id="formContain2">
+                <p
+                    class="text-[var(--Transversal-Neutrals-White,#FFF)] text-center congenial text-[24px] font-normal leading-[30px]">
+                    No te pierdas de las mejores ofertas que Regio tiene para ti, registrándote al newsletter</p>
+                <form class="mt-[15px]">
+                    <div class="flex">
+                        <div class="w-1/2 pr-1 md:pr-2">
+                            <label for="nombre"
+                                class="text-[var(--Transversal-Neutrals-White,#FFF)] font-[Assistant] text-[14px] font-mediu leading-[18.9px] tracking-[0.28px]">Nombre
+                                (s)</label>
+                            <input type="text" class="mt-[4px] rounded border-form1 w-full h-[34px] md:h-12"
+                                id="first_name2">
+                            <small id="first_name_error2" class="text-white hidden"></small>
+                        </div>
+                        <div class="w-1/2 pl-1 md:pl-2">
+                            <label for="apellidos"
+                                class="text-[var(--Transversal-Neutrals-White,#FFF)] font-[Assistant] text-[14px] font-mediu leading-[18.9px] tracking-[0.28px]">Apellidos
+                            </label>
+                            <input type="text" class="mt-[4px] rounded border-form1 w-full h-[34px] md:h-12"
+                                id="last_name2">
+                            <small id="last_name_error2" class="text-white hidden"></small>
+                        </div>
+                    </div>
+                    <div class="mt-[15px]">
+                        <label for="email"
+                            class="text-[var(--Transversal-Neutrals-White,#FFF)] font-[Assistant] text-[14px] font-mediu leading-[18.9px] tracking-[0.28px]">Correo
+                            electrónico</label>
+                        <input type="email" class="mt-[4px] rounded border-form1 w-full h-[34px] md:h-12"
+                            id="email2">
+                        <small id="email_error2" class="text-white hidden"></small>
+                    </div>
+                    <div class="mt-[15px]">
+                        <label for="celular"
+                            class="text-[var(--Transversal-Neutrals-White,#FFF)] font-[Assistant] text-[14px] font-mediu leading-[18.9px] tracking-[0.28px]">Celular</label>
+                        <input type="phone" class="mt-[4px] phone-placeholder pl-4 rounded w-full h-[34px] md:h-12"
+                            id="phone2" placeholder="10 dígitos">
+                        <small id="phone_error2" class="text-white hidden"></small>
+                    </div>
+                    <div class="mt-[15px] flex items-start">
+                        <input type="checkbox" class="mr-2 block align-top rounded" id="disclaimer2">
+                        <label
+                            class="text-[var(--Transversal-Neutrals-White,#FFF)] font-[Assistant] text-[12px] font-normal leading-[16.2px]"
+                            for="aceptar ">
+                            Acepto <a href="https://www.papelregio.com/politica-de-privacidad/" class="underline">términos y condiciones</a>. Deseo recibir ofertas y promociones de
+                            Regio.
+                        </label>
+                        <small id="disclaimer_error2" class="text-white hidden"></small>
+                    </div>
+                    <button type="submit"
+                        class="flex w-full h-[48px] px-[24px] justify-center items-center flex-shrink-0 rounded-[100px] text-white bg-[var(--regio-primary-deep-blue-900-p,#D71681)] hover:bg-[#CA1278] mt-[26px] lg:text-[20'x] submit2"
+                        id="submit2">Regístrate</button>
+                </form>
+            </div>
+            <!-- SUCCESS -->
+            <div id="successView2" class="hidden mx-auto px-6 lg:h-[250px]">
+                <div class="md:max-w-[392px]">
+                    <p class="text-white text-center congenial text-[24px] font-normal leading-[30px]">¡Te has
+                        registrado al <br> newsletter!</p>
+                </div>
+                <div class="md:max-w-[382px] mt-1 text-center text-white">
+                    <p>A partir de ahora, recibirás <span class="bold">novedades, promociones exclusivas y
+                            tips</span> para mejorar <br> tus ventas a tu correo electrónico.</p>
+                </div>
+                <div class="mt-[111px] md:mt-[24px]">
+                    <p class="text-center text-white underline"><a href="https://www.papelregio.com/">Ir a comprar</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- VALIDACION Y SUCCESS DE FORM2 -->
+
+            <script>
+                document.addEventListener("DOMContentLoaded", function() {
+                    var botonRegistro2 = document.querySelector(".submit2");
+            
+                    botonRegistro2.addEventListener("click", function(event) {
+                        event.preventDefault();
+            
+                        var firstName2 = document.getElementById("first_name2").value;
+                        var lastName2 = document.getElementById("last_name2").value;
+                        var email2 = document.getElementById("email2").value;
+                        var phone2 = document.getElementById("phone2").value;
+                        var terms2 = document.getElementById("disclaimer2").checked;
+                        var succesContain2 = document.getElementById("successView2");
+                        var formContain2 = document.getElementById("formContain2");
+            
+                        var firstNameError2 = document.getElementById("first_name_error2");
+                        var lastNameError2 = document.getElementById("last_name_error2");
+                        var emailError2 = document.getElementById("email_error2");
+                        var phoneError2 = document.getElementById("phone_error2");
+                        var termsError2 = document.getElementById("disclaimer_error2");
+            
+                        // Validación del nombre
+                        if (!firstName2.trim()) {
+                            firstNameError2.textContent = "El campo nombre(s) es obligatorio";
+                            firstNameError2.classList.remove("hidden");
+                            return;
+                        } else {
+                            firstNameError2.classList.add("hidden");
+                        }
+            
+                        // Validación del apellido
+                        if (!lastName2.trim()) {
+                            lastNameError2.textContent = "El campo apellidos es obligatorio";
+                            lastNameError2.classList.remove("hidden");
+                            return;
+                        } else {
+                            lastNameError2.classList.add("hidden");
+                        }
+            
+                        // Validación del email personal
+                        if (!email2.trim()) {
+                            emailError2.textContent = "El campo email es obligatorio";
+                            emailError2.classList.remove("hidden");
+                            return;
+                        } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email2)) { // Validación de email con regex
+                            emailError2.textContent = "Ingresa una dirección de email válida";
+                            emailError2.classList.remove("hidden");
+                            return;
+                        } else {
+                            emailError2.classList.add("hidden");
+                        }
+            
+                        // Validación del número de teléfono
+                        if (!phone2.trim()) {
+                            phoneError2.textContent = "El campo número de teléfono es obligatorio";
+                            phoneError2.classList.remove("hidden");
+                            return;
+                        } else if (!/^\d{10}$/.test(phone2)) { // Validación de teléfono con regex
+                            phoneError2.textContent = "El campo número de teléfono debe tener 10 dígitos";
+                            phoneError2.classList.remove("hidden");
+                            return;
+                        } else {
+                            phoneError2.classList.add("hidden");
+                        }
+            
+                        // Validación de términos
+                        if (!terms2) {
+                            termsError2.textContent = "Debes aceptar los términos y condiciones";
+                            termsError2.classList.remove("hidden");
+                            return;
+                        } else {
+                            termsError2.classList.add("hidden");
+                        }
+            
+                        // Si todas las validaciones pasan, enviamos los datos al servidor
+                        const raw = JSON.stringify({
+                            "first_name": firstName2,
+                            "last_name": lastName2,
+                            "personal_email": email2,
+                            "phone_number": phone2
+                        });
+            
+                        const requestOptions = {
+                            method: "POST",
+                            headers: {
+                                "Content-Type": "application/json"
+                            },
+                            body: raw
+                        };
+            
+                        fetch("https://api-es.ign i.com/api/v1/landing_regio/mayoreo/register", requestOptions)
+                            .then((response) => {
+                                if (!response.ok) {
+                                    throw new Error("Network response was not ok " + response.statusText);
+                                }
+                                return response.json();
+                            })
+                            .then((result) => {
+                                // Ocultar formulario y mostrar mensaje de éxito
+                                succesContain2.classList.remove("hidden");
+                                formContain2.classList.add("hidden");
+                            })
+                            .catch((error) => {
+                                console.error("Error al enviar el formulario:", error);
+                                alert("Ocurrió un error al enviar el formulario. Inténtalo nuevamente.");
+                            });
+                    });
+                });
+            </script>
+            
+        </div>
+    </div>
+    <!-- REGIO TIPS -->
+    <div
+        class="w-auto grid grid-cols-1 lg:grid-cols-2 max-w-[1200px] mx-auto mt-[64px] lg:mt-[120px] mb-[106px] overflow-hidden slider-grades-descuentos">
+        <div class="w-[510px] ml-auto flex items-center px-6 lg:px-0">
+            <div>
+                <p
+                    class="text-[var(--Transversal-Neutrals-Midnight,#242424)] congenial text-[18px] lg:text-[40px] font-normal leading-[25px] lg:leading-[50px] w-[243px] lg:w-[383px] mr-[62px]">
+                    Encuentra los mejores descuentos en tu tienda de abarrotes favorita</p>
+            </div>
+        </div>
+        <div>
+            <div class="swiper regio-tips-slider mt-[24px] lg:mt-0 pl-6 lg:pl-0">
+                <div class="swiper-wrapper">
+                    <!-- <a href="#"> -->
+                        <div class="swiper-slide w-[200px] lg:w-[238px] mr-[20px] bg-[#F8F8FC]">
+                            <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/papel-regio-rinde-4-maxi-rollos-400.png"
+                                class="w-[152px] lg:w-[154px] mx-auto lg:mt-[24px]" alt="">
+                            <p class="font-medium w-[177px] text-[#242424] text-center mx-auto">Regio Rinde+ 4 Rollos
+                                400s hojas</p>
+                            <span 
+                                class="underline font-[16px] lg:leading-[24px] text-[#142B85] mt-[15px] mb-[30px] mx-auto text-center block" data-product-id="2"><a target="_blank" href="https://garis.mayoreoenlinea.mx/products/hig-regio-r-10-4-400-hjs?_pos=1&_sid=ebc593d1f&_ss=r">Ir
+                                a comprar</a></span>
+                        </div>
+                    <!-- </a> -->
+                    <!-- <a href="#"> -->
+                        <div class="swiper-slide w-[200px] lg:w-[238px] mr-[20px] bg-[#F8F8FC]">
+                            <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/papel-regio-rinde-6-jumbo-rollos-500.png"
+                                class="w-[152px] lg:w-[154px] mx-auto lg:mt-[24px]" alt="">
+                            <p class="font-medium w-[177px] text-[#242424] text-center mx-auto">Regio Rinde+ 6 rollos
+                                500s
+                                hojas</p>
+                            <span
+                                class="underline font-[16px] lg:leading-[24px] text-[#142B85] mt-[15px] mb-[30px] mx-auto text-center block" data-product-id="3"><a target="_blank" href="https://garis.mayoreoenlinea.mx/collections/regio-rinde-mas">Ir
+                                a comprar</a></span>
+                        </div>
+                    <!-- </a> -->
+                    <!-- <a href="#"> -->
+                        <div class="swiper-slide w-[200px] lg:w-[238px] bg-[#F8F8FC]">
+                            <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/papel-regio-rinde-4-mega-rollos-600.png"
+                                class="w-[152px] lg:w-[154px] mx-auto lg:mt-[24px]" alt="">
+                            <p class="font-medium w-[177px] text-[#242424] text-center mx-auto">Regio Rinde+ 4 Rollos
+                                600s
+                                hojas</p>
+                            <span
+                                class="underline font-[16px] lg:leading-[24px] text-[#142B85] mt-[15px] mb-[30px] mx-auto text-center block" data-product-id="4"><a target="_blank" href="https://garis.mayoreoenlinea.mx/search?q=Regio+Rinde%2B&options%5Bprefix%5D=last">Ir
+                                a comprar</a></span>
+                        </div>
+                    <!-- </a> -->
+                </div>
+                <div class="swiper-scrollbar bottom-[-15px!important] z-[99] initial mt-[10px]" style="position: initial;"></div>
+            </div>
+            <script>
+                const swiper2 = new Swiper('.regio-tips-slider ', {
+                    slidesPerView: 'auto',
+                    spaceBetween: 20,
+                    direction: 'horizontal',
+                    loop: true,
+                    scrollbar: {
+                        el: '.swiper-scrollbar',
+                        draggable: true,
+                    },
+                    breakpoints: {
+                        767: {
+                            slidesPerView: 'auto'
+                        }
+                    }
+                });
+            </script>
+        </div>
+    </div>
+    <!-- Footer -->
+    <div class="bg-[#F8F8FC]">
+        <div class="max-w-1200px mx-auto px-6 md:px-0 pt-[42px] md:pt-[60px] md:pb-[60px] footer-container">
+            <div class="flex flex-col lg:flex-row items-center justify-center">
+                <div class="md:col-start-2 text-center md:text-left logo-footer-container md:relative md:pr-[106px]">
+                    <a href="">
+                        <img src="img/logo-regio-removebg-preview.png"
+                            alt="" class="w-[54.884px] lg:w-[109px] mx-auto">
+                    </a>
+                </div>
+                <div class="md:col-start-4 md:col-end-8 mt-3 md:mt-0">
+                    <div class="md:flex font-assistant">
+                        <div class="text-center md:text-left md:w-1/2">
+                            <ul>
+                                <li class="menu-footer mt-0.5"><a href="https://promos.papelregio.com/">Inicio</a></li>
+                                <li class="menu-footer mt-2"><a href="https://promos.papelregio.com/#productoIdeal">Papel Higiénico</a></li>
+                                <li class="menu-footer mt-2"><a href="https://promos.papelregio.com/#productoIdeal">Toallas de Cocina</a></li>
+                            </ul>
+                        </div>
+                        <div class="text-center md:text-left md:w-14/5 md:mt-0 md:ml-[88px]">
+                            <ul>
+                                <li class="menu-footer mt-2 md:mt-0"><a href="https://promos.papelregio.com/mayoristas/">Regio Mayoreo</a></li>
+                                <li class="menu-footer mt-2"><a href="https://promos.papelregio.com/#tooltips">Lanzamientos</a></li>
+                                <li class="menu-footer mt-2"><a href="https://www.papelregio.com/politica-de-privacidad/">Tratamiento de datos</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:col-start-10 md:col-span-3 text-center mb-[47px] mt-[35px] md:ml-[322px] flex">
+                    <a href="https://www.facebook.com/PapelRegio/?locale=es_LA">
+                        <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-facebook-circular.png"
+                            alt="" class="w-[34px] md:w-[40px] h-auto inline-block mx-2">
+                    </a>
+                    <a href="https://www.instagram.com/papelregiomx/?hl=es">
+                        <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-instagram-circular.png"
+                            alt="" class="w-[34px] md:w-[40px] h-auto inline-block mx-2">
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCxMNavJV8AkvDlHHrZ2vSqg">
+                        <img src="https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-youtube-circular.png"
+                            alt="" class="w-[34px] md:w-[40px] h-auto inline-block mx-2">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- mauqetado modal1 -->
+    <div class="modal micromodal-slide" id="modal-1" aria-hidden="true">
+        <div class="modal__overlay" tabindex="-1" data-micromodal-close>
+            <div class="bg-white p-[20px] lg:pr-[50px] max-w-[300px] lg:max-w-[892px] h-auto relative" role="dialog" aria-modal="true" aria-labelledby="modal-1-title">
+                <span data-micromodal-close class="ml-auto absolute right-[15px] top-[10px]" style="cursor: pointer;">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" width="24" height="24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </span>
+                <main class="modal__content" id="modal-1-content">
+                    <div class="lg:grid lg:grid-cols-2 lg:pt-[20px]">
+                        <div class="flex items-center justify-center flex-col flex-row">
+                            <img src="/public/img/img_regio_just-1.png" class=" h-[155.57px] lg:h-[280px]" id="first-img-modal"
+                                alt="">
+                        </div>
+                        <div class="w-full lg:w-[328px]">
+                            <p class="text-[18px] lg:text-[24px] leading-[30px] text- lg:text-left mt-2 lg:mt-0 font-medium" id="title-modal">Papel higiénico Regio
+                                Just1</p>
+                            <p class="text-[16px] leading-[24.8px] tracking-[0.02em] text-left lg:mt-2"
+                                id="description-modal">Con tan solo 1 hoja de este rollo, tú y toda tu familia
+                                obtendrán la máxima experiencia de suavidad, higiene y limpieza.</p>
+                            <table class="mt-6 w-full">
+                                <tr class=" ">
+                                    <td class="border-b border-[#242424] lg:h-[57px] text-[14px] lg:text-[16px] font-semibold leading-[24.8px] tracking-[0.02em] text-left w-auto lg:w-[328px] flex items-center"
+                                        id="small-description1">Hojas más largas y gruesas <span
+                                            class="ml-auto">+</span></td>
+                                </tr>
+                                <tr class=" ">
+                                    <td class="border-b border-[#242424] lg:h-[57px] text-[14px] lg:text-[16px] font-semibold leading-[24.8px] tracking-[0.02em] text-left w-auto lg:w-[328px] flex items-center"
+                                        id="small-description2">4x más absorbente <span class="ml-auto">+</span></td>
+                                </tr>
+                                <tr class=" ">
+                                    <td class="border-b border-[#242424] lg:h-[57px] text-[14px] lg:text-[16px] font-semibold leading-[24.8px] tracking-[0.02em] text-left w-auto lg:w-[328px] flex items-center"
+                                        id="small-description3">Centro absorb <span class="ml-auto">+</span></td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="col-span-2 flex items-center flex-row mx-auto mt-[30px] lg:mt-[68px]">
+                            <p class="w-[180px] mr-6">¿Dónde comprar?</p>
+                            <div class="w-[78px] mr-6">
+                                <img src="/public/img/icono-circular-amazon.png" class="w-[40px] h-[40px] lg:w-[78px] lg:h-[78px]"
+                                    alt="" id="store-icon1">
+                                <a href="#" target="_blank"
+                                        class="underline lg:mt-[10px] text-[#001A70] text-[12px] font-normal leading-[12px] lg:leading-[16.2px]"
+                                        id="url-store-1"><p class="text-center">Ir a comprar</p></a>
+                            </div>
+                            <div class="w-[78px] mr-6">
+                                <img src="/public/img/icono-circular-amazon.png" class="w-[40px] h-[40px] lg:w-[78px] lg:h-[78px]"
+                                    alt="" id="store-icon2">
+                                <a href="#" target="_blank"
+                                        class="underline lg:mt-[10px] text-[#001A70] text-[12px] font-normal leading-[12px] lg:leading-[16.2px]"
+                                        id="url-store-2"><p class="text-center">Ir a comprar</p></a>
+                            </div>
+                            <div class="w-[78px]">
+                                <img src="/public/img/icono-circular-amazon.png" class="w-[40px] h-[40px] lg:w-[78px] lg:h-[78px]"
+                                    alt="" id="store-icon3">
+                                <a href="#" target="_blank"
+                                        class="underline lg:mt-[10px] text-[#001A70] text-[12px] font-normal leading-[12px] lg:leading-[16.2px]"
+                                        id="url-store-3"><p class="text-center">Ir a comprar</p></a>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const productos = {
+            1: {
+                firstImg: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/300s_gray.jpg',
+                titulo: 'Regio Rinde+ 10x4s 300 hojas​',
+                descripcion: '¡Más rendimiento para cada hogar! Con Regio Rinde+, tus clientes tendrán un papel higiénico resistente que nunca falla. Su Sistema Maxiresist asegura que cada hoja sea ideal para durar más y cuidar mejor a toda la familia. Cuenta con la tecnología de Regio Odor Control que ayuda a eliminar los malos olores en al baño. ¡El producto que tus clientes siempre agradecerán encontrar en tu tienda! Con Regio Rinde+, lo bueno rinde+.',
+                smallDescription1: 'Más resistente y absorbente',
+                smallDescription2: 'Rendidor',
+                smallDescription3: 'Tecnología Odor Control',
+                iconoTienda1: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-circular-garis.png',
+                urlTienda1: 'https://garis.mayoreoenlinea.mx/collections/regio-rinde-mas',
+                iconoTienda2: 'https://via.placeholder.com/78',
+                urlTienda2: 'null',
+                iconoTienda3: 'https://via.placeholder.com/78',
+                urlTienda3: 'null',
+            },
+            2: {
+                firstImg: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/400s_gray.jpg',
+                titulo: 'Regio Rinde+ 10x4s 400 hojas',
+                descripcion: '¡Prueba Regio Rinde+! Tus clientes tendrán un papel higiénico resistente que nunca falla. Su Sistema Maxiresist asegura que cada hoja sea ideal para durar más y cuidar mejor a toda la familia. Cuenta con la tecnología de Regio Odor Control que ayuda a eliminar los malos olores en al baño. ¡El producto que tus clientes siempre agradecerán encontrar en tu tienda! Con Regio Rinde+, lo bueno rinde+. .',
+                smallDescription1: 'Más resistente y absorbente',
+                smallDescription2: 'Rendidor',
+                smallDescription3: 'Tecnología Odor Control',
+                iconoTienda1: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-circular-garis.png',
+                urlTienda1: 'https://garis.mayoreoenlinea.mx/collections/regio-rinde-mas',
+                iconoTienda2: 'https://via.placeholder.com/78',
+                urlTienda2: 'null',
+                iconoTienda3: 'https://via.placeholder.com/78',
+                urlTienda3: 'null',
+            },
+            3: {
+                firstImg: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/500s_gray.jpg',
+                titulo: 'Regio Rinde+ 8x6s 500 hojas',
+                descripcion: '¡Prueba Regio Rinde+! Tus clientes tendrán un papel higiénico resistente que nunca falla. Su Sistema Maxiresist asegura que cada hoja sea ideal para durar más y cuidar mejor a toda la familia. Cuenta con la tecnología de Regio Odor Control que ayuda a eliminar los malos olores en al baño. ¡El producto que tus clientes siempre agradecerán encontrar en tu tienda! Con Regio Rinde+, lo bueno rinde+. ',
+                smallDescription1: 'Más resistente y absorbente',
+                smallDescription2: 'Rollos Jumbo',
+                smallDescription3: 'Tecnología Odor Control',
+                iconoTienda1: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-circular-garis.png',
+                urlTienda1: 'https://garis.mayoreoenlinea.mx/collections/regio-rinde-mas',
+                iconoTienda2: 'https://via.placeholder.com/78',
+                urlTienda2: 'null',
+                iconoTienda3: 'https://via.placeholder.com/78',
+                urlTienda3: 'null',
+            },
+            4: {
+                firstImg: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/600s_gray.jpg',
+                titulo: 'Regio Rinde+ 10x4s 600 hojas',
+                descripcion: '¡Prueba Regio Rinde+! Tus clientes tendrán un papel higiénico resistente que nunca falla. Su Sistema Maxiresist asegura que cada hoja sea ideal para durar más y cuidar mejor a toda la familia. Cuenta con la tecnología de Regio Odor Control que ayuda a eliminar los malos olores en al baño. ¡El producto que tus clientes siempre agradecerán encontrar en tu tienda! Con Regio Rinde+, lo bueno rinde+.',
+                smallDescription1: 'Más resistente y absorbente',
+                smallDescription2: 'Rendidor',
+                smallDescription3: 'Tecnología Odor Control',
+                iconoTienda1: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-circular-garis.png',
+                urlTienda1: 'https://garis.mayoreoenlinea.mx/collections/regio-rinde-mas',
+                iconoTienda2: 'https://via.placeholder.com/78',
+                urlTienda2: 'null',
+                iconoTienda3: 'https://via.placeholder.com/78',
+                urlTienda3: 'null',
+            },
+            5: {
+                firstImg: '/img/papel-regio-ecomax-4-xl-rollos.jpg',
+                titulo: 'Regio EcoMAX 10x4s 250 hojas​​',
+                descripcion: 'Regio EcoMAX es el papel higiénico que a tu familia le encantara, hazle ecó a lo bueno... resistente, no bloquea y sus rollos más grandes XL. No dejes pasar la oportunidad y prueba el nuevo Regio EcoMAX.',
+                smallDescription1: 'No Bloquea',
+                smallDescription2: 'Resistente',
+                smallDescription3: 'Super Grande XL',
+                iconoTienda1: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-circular-garis.png',
+                urlTienda1: 'https://garis.mayoreoenlinea.mx/products/hig-regio-ecomax-10-4-250-baja?_pos=1&_sid=ac54b326e&_ss=r',
+                iconoTienda2: 'https://via.placeholder.com/78',
+                urlTienda2: 'null',
+                iconoTienda3: 'https://via.placeholder.com/78',
+                urlTienda3: 'null',
+            },
+            6: {
+                firstImg: '/img/papel-regio-aires-de-lavanda-4-rollos-200.jpg',
+                titulo: 'Regio Aires de Lavanda 14x4s 200 hojas',
+                descripcion: 'Ofrece a tus clientes un espacio de tranquilidad, relajación y privado. Con su delicado aroma, Regio Aires de Lavanda hará que cada uso sea una experiencia sensorial única e incomparable. Además, cuenta con la tecnología de Regio Odor Control, que ayuda a eliminar los olores desagradables del baño ¡Regio Aires de Lavanda es tu oportunidad para destacar en el mercado!',
+                smallDescription1: 'Delicado aroma a Lavandas',
+                smallDescription2: '4 super rollos',
+                smallDescription3: 'Tecnología Odor Control',
+                iconoTienda1: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-circular-garis.png',
+                urlTienda1: 'https://garis.mayoreoenlinea.mx/search?q=aires+de+lavanda&options%5Bprefix%5D=last',
+                iconoTienda2: 'https://via.placeholder.com/78',
+                urlTienda2: 'null',
+                iconoTienda3: 'https://via.placeholder.com/78',
+                urlTienda3: 'null',
+            },
+            7: {
+                firstImg: '/img/papel-regio-aires-de-lavanda-4-rollos-300.jpg',
+                titulo: 'Regio Aires de Lavanda 12x4s 300 hojas​​​',
+                descripcion: 'Ofrece a tus clientes un espacio de tranquilidad, relajación y privado. Con su delicado aroma, Regio Aires de Lavanda hará que cada uso sea una experiencia sensorial única e incomparable. Además, cuenta con la tecnología de Regio Odor Control, que ayuda a eliminar los olores desagradables del baño ¡Regio Aires de Lavanda es tu oportunidad para destacar en el mercado!',
+                smallDescription1: 'Delicado aroma a Lavandas',
+                smallDescription2: '4 super rollos',
+                smallDescription3: 'Tecnología Odor Control',
+                iconoTienda1: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-circular-garis.png',
+                urlTienda1: 'https://garis.mayoreoenlinea.mx/search?q=aires+de+lavanda&options%5Bprefix%5D=last',
+                iconoTienda2: 'https://via.placeholder.com/78',
+                urlTienda2: 'null',
+                iconoTienda3: 'https://via.placeholder.com/78',
+                urlTienda3: 'null',
+            },
+            8: {
+                firstImg: '/img/papel-regio-aires-de-lavanda-4-rollos-500.jpg',
+                titulo: 'Regio Aires de Lavanda 6x4s 500 hojas',
+                descripcion: 'Ofrece a tus clientes un espacio de tranquilidad, relajación y privado. Con su delicado aroma, Regio Aires de Lavanda hará que cada uso sea una experiencia sensorial única e incomparable. Además, cuenta con la tecnología de Regio Odor Control, que ayuda a eliminar los olores desagradables del baño ¡Regio Aires de Lavanda es tu oportunidad para destacar en el mercado!',
+                smallDescription1: 'Delicado aroma a Lavandas',
+                smallDescription2: 'Tecnología Odor Control',
+                smallDescription3: 'Más resistente y absorbente',
+                iconoTienda1: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-circular-garis.png',
+                urlTienda1: 'https://garis.mayoreoenlinea.mx/search?q=aires+de+lavanda&options%5Bprefix%5D=last',
+                iconoTienda2: 'null',
+                urlTienda2: 'null',
+                iconoTienda3: 'null',
+                urlTienda3: 'null',
+            },
+            9: {
+                firstImg: '/img/papel-regio-aires-de-lavanda-32-rollos.jpg',
+                titulo: 'Regio Aires Lavanda 3x32s 200 hojas',
+                descripcion: 'Ofrece a tus clientes un espacio de tranquilidad, relajación y privado. Con su delicado aroma, Regio Aires de Lavanda hará que cada uso sea una experiencia sensorial única e incomparable. Además, cuenta con la tecnología de Regio Odor Control, que ayuda a eliminar los olores desagradables del baño ¡Regio Aires de Lavanda es tu oportunidad para destacar en el mercado!',
+                smallDescription1: 'Delicado aroma a Lavandas',
+                smallDescription2: '32s rollos resistentes',
+                smallDescription3: 'Tecnología Odor Control',
+                iconoTienda1: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-circular-garis.png',
+                urlTienda1: 'https://garis.mayoreoenlinea.mx/products/hig-regio-aires-lavanda-3-32-200?_pos=3&_sid=5fabc77db&_ss=r',
+                iconoTienda2: 'null',
+                urlTienda2: 'null',
+                iconoTienda3: 'https://via.placeholder.com/78',
+                urlTienda3: 'null',
+            },
+            10: {
+                firstImg: '/img/papel-regio-ecomax-4-xl-rollos.jpg',
+                titulo: 'Papel Higinico Regio EcoMAX, 4 rollos',
+                descripcion: '"Si tus clientes buscan una opción resistente y económica Regio EcoMAX es el producto a ofrecer. Con rollos XL, más grandes y una resistencia superior, este papel higiénico garantiza un uso prolongado y sin bloqueos en los baños. ¡Ofrece a tus clientes una opción accesible y rendidora que no compromete la calidad! Regio EcoMAX, te hace eco.',
+                smallDescription1: '4 rollos XL',
+                smallDescription2: 'No bloquea tu baño',
+                smallDescription3: 'Max rendidor',
+                iconoTienda1: 'https://res.cloudinary.com/db5aa33ix/image/upload/v1776923757/claro_mayoristas/icono-circular-garis.png',
+                urlTienda1: 'https://garis.mayoreoenlinea.mx/products/hig-regio-ecomax-4-12-220-baja',
+                iconoTienda2: 'https://via.placeholder.com/78',
+                urlTienda2: 'null',
+                iconoTienda3: 'https://via.placeholder.com/78',
+                urlTienda3: 'null',
+            }
+        };
+    
+        document.querySelectorAll('.ver-detalle').forEach(button => {
+        button.addEventListener('click', function() {
+            const productId = this.getAttribute('data-product-id');
+            const producto = productos[productId];
+
+            document.getElementById('first-img-modal').src = producto.firstImg;
+            document.getElementById('title-modal').textContent = producto.titulo;
+            document.getElementById('description-modal').textContent = producto.descripcion;
+            document.getElementById('small-description1').textContent = producto.smallDescription1;
+            document.getElementById('small-description2').textContent = producto.smallDescription2;
+            document.getElementById('small-description3').textContent = producto.smallDescription3;
+
+            const tiendas = [
+                { icon: 'store-icon1', url: 'url-store-1', iconSrc: producto.iconoTienda1, link: producto.urlTienda1 },
+                { icon: 'store-icon2', url: 'url-store-2', iconSrc: producto.iconoTienda2, link: producto.urlTienda2 },
+                { icon: 'store-icon3', url: 'url-store-3', iconSrc: producto.iconoTienda3, link: producto.urlTienda3 },
+            ];
+
+            tiendas.forEach((tienda) => {
+                const iconElement = document.getElementById(tienda.icon);
+                const urlElement = document.getElementById(tienda.url);
+
+                if (tienda.link === 'null') {
+                    iconElement.style.display = 'none';
+                    urlElement.style.display = 'none';
+                } else {
+                    iconElement.src = tienda.iconSrc;
+                    iconElement.style.display = 'block';
+                    urlElement.href = tienda.link;
+                    urlElement.style.display = 'block';
+                }
+            });
+
+            MicroModal.show('modal-1');
+        });
+    });
+    </script>
+    
+
+</body>
+
+</html>
